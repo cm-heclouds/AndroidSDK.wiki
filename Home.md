@@ -49,7 +49,8 @@ OneNET默认的API服务器地址为`api.heclouds.com`，但是有些移动的�
     android:value="API url"/>
 ```
 
-- 初始化
+<a name="1.3"></a>
+## 1.3 初始化
 
 SDK在使用相应的API前需要进行初始化工作，需要在应用自定义的Application中增加如下代码
 
