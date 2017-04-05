@@ -2,4 +2,8 @@
 	- 1.1 [SDK集成](https://github.com/cm-heclouds/AndroidSDK/wiki#1.1)
 	- 1.2 [设置AndroidManifest.xml](https://github.com/cm-heclouds/AndroidSDK/wiki#1.2)
 
+- 2 [功能使用](https://github.com/cm-heclouds/AndroidSDK/wiki/2-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8)
+	- 2.1 [设置APP-KEY](https://github.com/cm-heclouds/AndroidSDK/wiki/2-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#2.1)
+	- 2.2 [HTTP请求结果回调](https://github.com/cm-heclouds/AndroidSDK/wiki/2-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#2.2)
+
 - 3 [API查询](https://github.com/cm-heclouds/AndroidSDK/wiki/3-API%E6%9F%A5%E8%AF%A2)
