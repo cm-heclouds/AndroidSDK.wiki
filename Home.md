@@ -1,5 +1,6 @@
 # 1 配置开发环境
 
+<a name="1.1"></a>
 ## 1.1 SDK集成
 
 SDK及Sample使用Android Studio开发，所以使用Android Studio的开发者可以按照以下方式进行集成：
@@ -15,6 +16,7 @@ SDK及Sample使用Android Studio开发，所以使用Android Studio的开发者�
 
 3.jcenter方式集成
 
+<a name="1.2"></a>
 ## 1.2 设置AndroidManifest.xml
 
 - 声明权限
