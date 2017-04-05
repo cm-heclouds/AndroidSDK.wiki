@@ -61,3 +61,28 @@ public void onCreate() {
     OneNetApi.init(this, true);
 }
 ```
+
+<a name="1.4"></a>
+## 1.4 代码混淆
+
+为了保证正常使用 SDK ，请在 proguard-rules.pro 文件中添加以下代码：
+
+```java
+-dontwarn com.chinamobile.iot.onenet.**
+-keep class com.chinamobile.iot.onenet.** { *; }
+
+-dontwarn okhttp3.**
+-keep class okhttp3.** {*;}
+-dontwarn okio.**
+```
+
+<a name="1.5"></a>
+## 1.5 系统要求
+
+- SDK运行要求：Android 1.6 (API 4) 及以上
+- Sample运行要求：Android 4.1 (API 16) 及以上
+
+<a name="1.6"></a>
+## 1.6 使用须知
+
+v2.0版本完全重写了SDK，传输层使用OkHttp3，API根据[OneNET RESTful文档](http://www.heclouds.com/doc/art262.html#68)做了相应的增减，API与v1.0不兼容，请使用了v1.0版本的开发者慎重升级。
