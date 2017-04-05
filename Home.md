@@ -9,7 +9,7 @@ SDK及Sample使用Android Studio开发，所以使用Android Studio的开发者�
 - 直接Clone项目代码，将`onenet-sdk`模块导入到自己的项目中
 - 在application module的`build.gradle`文件中添加对SDK的依赖，如下图所示
 
-![](img/1/1.png)
+![](https://github.com/cm-heclouds/AndroidSDK/wiki/img/1/1.png)
 
 2.导入库文件
 
@@ -35,7 +35,7 @@ SDK及Sample使用Android Studio开发，所以使用Android Studio的开发者�
 
 其中value的值为OneNET开发者中心创建的产品apikey
 
-![](img/1/2.png)
+![](https://github.com/cm-heclouds/AndroidSDK/wiki/img/1/2.png)
 
 - 设置SDK访问的服务器地址
 
