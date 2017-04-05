@@ -85,4 +85,4 @@ public void onCreate() {
 <a name="1.6"></a>
 ## 1.6 使用须知
 
-v2.0版本完全重写了SDK，传输层使用OkHttp3，API根据[OneNET RESTful文档](http://www.heclouds.com/doc/art262.html#68)做了相应的增减，API与v1.0不兼容，请使用了v1.0版本的开发者慎重升级。
+v2.0版本完全重写了SDK，传输层使用OkHttp3，API根据[OneNET RESTful文档](http://www.heclouds.com/doc/art262.html#68)做了相应的增减，API与v1.x不兼容，请使用了v1.x版本的开发者慎重升级。
