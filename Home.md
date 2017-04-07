@@ -12,9 +12,13 @@ SDK及Sample使用Android Studio开发，所以使用Android Studio的开发者�
 
 ![](https://github.com/cm-heclouds/AndroidSDK/wiki/img/1/1.png)
 
-2.导入库文件
+2.build.gradle中添加依赖
 
-3.jcenter方式集成
+```gradle
+dependencies {
+    compile 'com.chinamobile.iot.onenet:onenet-sdk:2.0.0'
+}
+```
 
 <a name="1.2"></a>
 ## 1.2 设置AndroidManifest.xml
