@@ -47,7 +47,7 @@ dependencies {
 
 - 设置SDK访问的服务器地址
 
-OneNET默认的API服务器地址为`api.heclouds.com`，但是有些移动的省公司使用了自己的服务器，所以SDK的API地址做成了可配置的，需要在application标签中加入
+OneNET默认的API服务器地址为`api.heclouds.com`，但是有些移动的省公司使用了自己的服务器，如福建公司的API服务器地址为`api.fj.cmcconenet.com`，所以SDK的API地址做成了可配置的，需要在application标签中加入
 
 ```xml
 <meta-data
