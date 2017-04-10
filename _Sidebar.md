@@ -10,6 +10,7 @@
     - 2.1 [设置APP-KEY](https://github.com/cm-heclouds/AndroidSDK/wiki/2-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#2.1)
     - 2.2 [HTTP请求结果回调](https://github.com/cm-heclouds/AndroidSDK/wiki/2-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#2.2)
     - 2.3 [地图数据点](https://github.com/cm-heclouds/AndroidSDK/wiki/2-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#2.3)
+    - 2.4 [关于地图坐标系的偏移问题](https://github.com/cm-heclouds/AndroidSDK/wiki/2-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#2.4)
 
 - 3 [API查询](https://github.com/cm-heclouds/AndroidSDK/wiki/3-API%E6%9F%A5%E8%AF%A2)
 
