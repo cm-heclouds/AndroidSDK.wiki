@@ -43,6 +43,8 @@ dependencies {
 
 ![](https://github.com/cm-heclouds/AndroidSDK/wiki/img/1/2.png)
 
+关于如何创建产品和获取apikey的文档，开发者可以参考OneNET开发文档[快速开始](http://www.heclouds.com/doc/art243.html#66)和[接入帮助](http://www.heclouds.com/doc/art79.html#29)
+
 - 设置SDK访问的服务器地址
 
 OneNET默认的API服务器地址为`api.heclouds.com`，但是有些移动的省公司使用了自己的服务器，所以SDK的API地址做成了可配置的，需要在application标签中加入
@@ -89,4 +91,5 @@ public void onCreate() {
 <a name="1.6"></a>
 ## 1.6 使用须知
 
-v2.0版本完全重写了SDK，传输层使用OkHttp3，API根据[OneNET RESTful文档](http://www.heclouds.com/doc/art262.html#68)做了相应的增减，API与v1.x不兼容，请使用了v1.x版本的开发者慎重升级。
+- v2.0版本完全重写了SDK，传输层使用[OkHttp3](https://github.com/square/okhttp)，API根据[OneNET RESTful文档](http://www.heclouds.com/doc/art262.html#68)做了相应的增减，API与v1.x不兼容，请使用了v1.x版本的开发者慎重升级。
+- 如果开发者项目中使用了[OkHttp](https://github.com/square/okhttp)，建议在集成了SDK后去掉项目中对OkHttp的依赖，防止编译时发生冲突报错。
