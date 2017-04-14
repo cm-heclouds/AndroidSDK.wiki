@@ -14,9 +14,11 @@ SDK及Sample使用Android Studio开发，所以使用Android Studio的开发者�
 
 2.build.gradle中添加依赖
 
+推荐使用这种方式集成
+
 ```gradle
 dependencies {
-    compile 'com.chinamobile.iot.onenet:onenet-sdk:2.0.0'
+    compile 'com.chinamobile.iot.onenet:onenet-sdk:+'
 }
 ```
 
