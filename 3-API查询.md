@@ -1,1 +1,1 @@
-[API Reference](https://rawgit.com/cm-heclouds/AndroidSDK/develop/doc/index.html)
+[API Reference](https://cdn.rawgit.com/cm-heclouds/AndroidSDK/d4e406ea/doc/index.html)
