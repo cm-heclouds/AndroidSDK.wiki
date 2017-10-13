@@ -94,4 +94,12 @@ public void onCreate() {
 ## 1.6 使用须知
 
 - v2.0版本完全重写了SDK，传输层使用[OkHttp3](https://github.com/square/okhttp)，API根据[OneNET RESTful文档](http://www.heclouds.com/doc/art262.html#68)做了相应的增减，API与v1.x不兼容，请使用了v1.x版本的开发者慎重升级。
-- 如果开发者项目中使用了[OkHttp](https://github.com/square/okhttp)，建议在集成了SDK后去掉项目中对OkHttp的依赖，防止编译时发生冲突报错。
+- 如果开发者项目中使用了[OkHttp](https://github.com/square/okhttp)，建议在集成了SDK时使用exclude命令排除SDK中的OkHttp依赖，防止因为版本不同编译时发生冲突报错，即
+```gradle
+dependencies {
+    compile ('com.chinamobile.iot.onenet:onenet-sdk:2.0.3') {
+        exclude group: 'com.squareup.okhttp3', module: 'okhttp'
+        exclude group: 'com.squareup.okhttp3', module: 'logging-interceptor'
+    }
+}
+```
