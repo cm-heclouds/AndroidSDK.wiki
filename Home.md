@@ -53,6 +53,12 @@ OneNET默认的API服务器地址为`api.heclouds.com`，但是有些移动的�
 
 ```xml
 <meta-data
+    android:name="com.chinamobile.iot.onenet.SCHEME"
+    android:value="https"/>
+```
+
+```xml
+<meta-data
     android:name="com.chinamobile.iot.onenet.HOST"
     android:value="API url"/>
 ```
