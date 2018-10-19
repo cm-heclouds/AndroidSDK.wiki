@@ -72,7 +72,13 @@ SDK在使用相应的API前需要进行初始化工作，需要在应用自定�
 @Override
 public void onCreate() {
     super.onCreate();
-    OneNetApi.init(this, true);
+    Config config = Config.newBuilder()
+            .connectTimeout(60000, TimeUnit.MILLISECONDS) // 连接超时时间
+            .readTimeout(60000, TimeUnit.MILLISECONDS)    // 读取数据超时时间
+            .writeTimeout(60000, TimeUnit.MILLISECONDS)   // 发送数据超时时间
+            .retryCount(2) // 连接失败重试次数
+            .build();
+    OneNetApi.init(this, true, config);
 }
 ```
 
